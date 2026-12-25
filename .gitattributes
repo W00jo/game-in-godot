@@ -1,0 +1,9 @@
+# GDScript
+*.gd linguist-language=GDScript
+*.gdshader linguist-language=GLSL
+
+*.gd text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.godot text eol=lf
+*.csv text eol=lf
