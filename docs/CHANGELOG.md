@@ -79,7 +79,5 @@ This serves two purposes:
 1. People can see what changes they might expect in upcoming releases
 2. At release time, you can move the Unreleased section changes into a new release version section.
 
-<!-- Optional version links once you start creating git tags (replace tags as needed):
 [Unreleased]: https://github.com/W00jo/godot-repo-template/compare/v0.2.0...HEAD
 [0.2.0]: https://github.com/W00jo/godot-repo-template/releases/tag/v0.2.0
--->
